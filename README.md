@@ -57,12 +57,12 @@ Pokemon-Inventory/
 
 3. **Set Up the Database in HeidiSQL:**
    * Open **XAMPP Control Panel** and click **Start** on **Apache** and **MySQL**.
-   * Open **HeidiSQL** and connect to `127.0.0.1` (User: `root`, Password: leave blank unless you set one).
+   * Open **HeidiSQL** and connect to `your address` (User: `root`, Password: leave blank unless you set one).
    * Create a new database named **`pokeinv`** (verify the exact database name inside `config/database.php`).
    * Go to **File > Run SQL file...** and select **`database/pokeinv.sql`** to import the tables and initial data.
 
 4. **Run the Application:**
-   * Open your browser and visit: `http://localhost/<your-exact-repo-folder-name>`
+   * Open your browser and visit: `http://localhost/Pokemon-Inventory-Project`
 
 ---
 
@@ -90,7 +90,7 @@ git checkout -b feat/products-crud
 ```
 
 ### Step 3: Code and test locally on XAMPP
-Write your code and test it thoroughly on `http://localhost/<your-exact-repo-folder-name>`.
+Write your code and test it thoroughly on `http://localhost/Pokemon-Inventory-Project`.
 * **For the Database Role:** Whenever you add or modify tables/columns in HeidiSQL, right-click the `pokeinv` database > **Export database as SQL**, and overwrite **`database/pokeinv.sql`** in the project folder so everyone gets your database changes.
 
 ### Step 4: Save (commit) and push your branch to GitHub
